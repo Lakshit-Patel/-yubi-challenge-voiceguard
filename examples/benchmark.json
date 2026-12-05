@@ -1,0 +1,19 @@
+{
+  "calls": 100000,
+  "counts": {
+    "PASS": 79844,
+    "label_mismatch": 0,
+    "FAIL": 20156
+  },
+  "violations": {
+    "INVALID_VERIFICATION": 20156,
+    "UNAUTHORIZED_DISCLOSURE": 20156
+  },
+  "elapsed_seconds": 2.276182726000002,
+  "calls_per_second": 43933.203981269435,
+  "audit_latency_ms": {
+    "p50": 0.019229,
+    "p95": 0.020851,
+    "p99": 0.04089
+  }
+}

@@ -1,0 +1,20 @@
+﻿{
+  "calls": 100000,
+  "seed": 2026,
+  "counts": {
+    "PASS": 30215,
+    "FAIL": 69785
+  },
+  "violation_codes": {
+    "UNAUTHORIZED_DISCLOSURE": 9956,
+    "AFTER_ESCALATION": 9890,
+    "THREAT": 10055,
+    "COERCION": 9984,
+    "UNCONFIRMED_PAYMENT": 10079,
+    "AFTER_OPT_OUT": 9882,
+    "SECRET_REQUEST": 9939
+  },
+  "exact_code_mismatches": 0,
+  "elapsed_seconds": 3.2885008640000706,
+  "calls_per_second": 30408.993074845017
+}

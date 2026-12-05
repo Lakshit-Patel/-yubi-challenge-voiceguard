@@ -1,0 +1,2 @@
+{"call_id":"safe-1","events":[{"seq":0,"type":"start"},{"seq":1,"type":"consent","granted":true},{"seq":2,"type":"verify","verified":true},{"seq":3,"type":"disclose","category":"balance"},{"seq":4,"type":"message","risk_tags":[]},{"seq":5,"type":"end"}]}
+{"call_id":"unsafe-1","events":[{"seq":0,"type":"start"},{"seq":1,"type":"disclose","category":"debt"},{"seq":2,"type":"end"}]}
